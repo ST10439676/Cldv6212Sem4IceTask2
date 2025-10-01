@@ -1,0 +1,17 @@
+@model Product
+
+@{
+    Layout = "_Layout";
+}
+
+<h2>Add Product</h2>
+
+<form asp-action="AddProduct">
+    <span asp-validation-for="ProductName"></span>
+    <label asp-for="ProductName">Name</label>
+    <input type="text" asp-for="ProductName"/>
+    <span asp-validation-for="Price"></span>
+    <label asp-for="Price">Price</label>
+    <input type="text" asp-for="Price"/>
+    <input type="submit" value="AddProduct"/>
+</form>
